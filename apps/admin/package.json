@@ -1,0 +1,36 @@
+{
+  "name": "@dpp/admin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@dpp/ai-analysis": "workspace:*",
+    "@dpp/browser-extractor": "workspace:*",
+    "@dpp/configuration": "workspace:*",
+    "@dpp/db": "workspace:*",
+    "@dpp/pipeline": "workspace:*",
+    "@dpp/prompt-generator": "workspace:*",
+    "@dpp/schemas": "workspace:*",
+    "@dpp/section-detector": "workspace:*",
+    "@dpp/shared-types": "workspace:*",
+    "@dpp/ui": "workspace:*",
+    "lucide-react": "^0.469.0",
+    "next": "^15.1.6",
+    "playwright": "^1.49.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2"
+  }
+}

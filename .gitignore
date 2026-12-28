@@ -1,0 +1,11 @@
+node_modules/
+.next/
+dist/
+storage/internal-captures/
+storage/public-assets/
+storage/*.db
+storage/*.db-wal
+storage/*.db-shm
+.env
+.env.local
+*.log

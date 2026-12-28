@@ -1,0 +1,1 @@
+# Apps Workspace\n\n- `web/`: Public Next.js (.tsx) App Router platform\n- `admin/`: Internal Next.js (.tsx) Admin, Extractor & QA Review platform\n- `api/`: FastAPI REST & OpenAPI backend\n

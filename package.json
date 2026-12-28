@@ -1,0 +1,21 @@
+{
+  "name": "design-prompt-platform",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @dpp/web dev",
+    "build:web": "pnpm --filter @dpp/web build",
+    "dev:admin": "pnpm --filter @dpp/admin dev",
+    "build:admin": "pnpm --filter @dpp/admin build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run",
+    "poc:run": "tsx scripts/run-phase1-poc.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@dpp/browser-extractor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@dpp/configuration": "workspace:*",
+    "@dpp/db": "workspace:*",
+    "@dpp/shared-types": "workspace:*",
+    "playwright": "^1.49.1",
+    "sharp": "^0.33.5"
+  }
+}
